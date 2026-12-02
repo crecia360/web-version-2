@@ -28,10 +28,11 @@
   "rewrites": [
     { "source": "/gohome-oropendolas-habitaciones", "destination": "https://gohome-oropendolas-habitaciones.vercel.app/gohome-oropendolas-habitaciones" },
     { "source": "/gohome-oropendolas-habitaciones/:path*", "destination": "https://gohome-oropendolas-habitaciones.vercel.app/gohome-oropendolas-habitaciones/:path*" },
-    { "source": "/gohome-miraflores-porta", "destination": "https://gohome-miraflores-porta.vercel.app/gohome-miraflores-porta" },
-    { "source": "/gohome-miraflores-porta/:path*", "destination": "https://gohome-miraflores-porta.vercel.app/gohome-miraflores-porta/:path*" }
+    { "source": "/gohome-miraflores-porta-habitacion", "destination": "https://gohome-miraflores-porta-habitacion.vercel.app/gohome-miraflores-porta-habitacion" },
+    { "source": "/gohome-miraflores-porta-habitacion/:path*", "destination": "https://gohome-miraflores-porta-habitacion.vercel.app/gohome-miraflores-porta-habitacion/:path*" }
   ],
   "redirects": [
+    { "source": "/gohome-miraflores-porta", "destination": "/gohome-miraflores-porta-habitacion", "permanent": true },
     { "source": "/negocios-skill-77", "destination": "/skill-negocios-77", "permanent": true },
     { "source": "/negocios-skill-78", "destination": "/skill-negocios-78", "permanent": true },
     { "source": "/negocios-skill-90", "destination": "/skill-negocios-90", "permanent": true },
