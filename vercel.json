@@ -27,7 +27,9 @@
   ],
   "rewrites": [
     { "source": "/gohome-oropendolas-habitaciones", "destination": "https://gohome-oropendolas-habitaciones.vercel.app/gohome-oropendolas-habitaciones" },
-    { "source": "/gohome-oropendolas-habitaciones/:path*", "destination": "https://gohome-oropendolas-habitaciones.vercel.app/gohome-oropendolas-habitaciones/:path*" }
+    { "source": "/gohome-oropendolas-habitaciones/:path*", "destination": "https://gohome-oropendolas-habitaciones.vercel.app/gohome-oropendolas-habitaciones/:path*" },
+    { "source": "/gohome-miraflores-porta", "destination": "https://gohome-miraflores-porta.vercel.app/gohome-miraflores-porta" },
+    { "source": "/gohome-miraflores-porta/:path*", "destination": "https://gohome-miraflores-porta.vercel.app/gohome-miraflores-porta/:path*" }
   ],
   "redirects": [
     { "source": "/negocios-skill-77", "destination": "/skill-negocios-77", "permanent": true },
